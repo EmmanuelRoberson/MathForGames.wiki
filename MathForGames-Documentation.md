@@ -27,17 +27,106 @@
 
 1. _System Architecture_
 
-| 
+| Vector2
 |:-----------
-| 
-| 
+| - x_pos_: float
+| - y_pos_: float
+| + Vector2()
+| + Vector2(float x, float y)
+| + get_x(): float 
+| + get_y(): float 
+| + operator + (Vector2& rhs): Vector2 
+| + operator - (Vector2& rhs): Vector2
+| + operator * :(float rhs)Vector2
+| + operator == (Vector2& rhs): bool 
+| + operator != (Vector2& rhs): bool 
+| + magnitude(): float 
+| + normalise(): Vector2 
+| + distance(Vector2 other): float 
+| + dot(Vector2 other): float 
+| + operator [](int index): float 
+| + operator float* ();
 
-|
+| Vector3
 |:------------
-|
-|
+| - x_pos_: float 
+| - y_pos_: float 
+| - z_pos_: float 
+| + Vector3()
+| + Vector3(float x, float y, float z)
+| + GetX(): float 
+| + GetY(): float 
+| + GetZ(): float 
+| + operator + (Vector3& rhs): Vector3 
+| + operator - (Vector3& rhs): Vector3 
+| + operator * (float rhs): Vector3 
+| + operator == (Vector3& rhs): bool 
+| + operator != (Vector3& rhs): bool 
+| + magnitude(): float 
+| + normalise(): Vector3 
+| + distance(Vector3 other): float  
+| + dot(Vector3 other): float 
+| + cross(Vector3 other): Vector3 
+| + operator[] (int index): float& 
+| + operator float* ()
 
-2. _User Interface GIF_
+| Vector4
+|:------------
+| - x_pos_: float
+| - y_pos_: flaot
+| - z_pos_: float
+| - w_pos_: float
+| + Vector4()
+| + Vector4(float x, float y, float z, float w)
+| + get_x(): float  
+| + get_y(): float 
+| + get_z(): float 
+| + get_w(): float 
+| + operator + (Vector4& rhs): Vector4 
+| + operator - (Vector4& rhs): Vector4 
+| + operator * (float rhs): Vector4 
+| + operator == (Vector4& rhs): bool 
+| + operator != (Vector4& rhs): bool 
+| + magnitude(): float 
+| + normalise(): Vector4 
+| + cross(Vector4 other): Vector4 
+| + distance(Vector4 other): float 
+| + dot(Vector4 other): float 
+| + operator[] (int index): float& 
+| + operator float* ()
+
+| Matrix3
+|:------------
+| - matrixData[3][3]: float  
+| - identityMatrixData[3][3]: float 
+| + Matrix3()
+| + Matrix3(Vector3, Vector3, Vector3)
+| + Matrix3(float, float, float, float, float, float,float, float, float)
+| + operator* (Matrix3): Matrix3 
+| + operator* (Vector3): Vector3 
+| + operator float*()
+| + operator[] (int): Vector3& 
+| + setRotateX(float): void 
+| + setRotateY(float): void 
+| + setRotateZ(float): void 
+
+| Matrix4
+|:------------
+| - matrixData[4][4]]: float  
+| - identityMatrixData[4][4]: float 
+| + Matrix4()
+| + Matrix4(Vector4, Vector4, Vector4)
+| + Matrix4(float, float, float, float, float, float,float, float, float)
+| + operator* (Matrix4): Matrix4 
+| + operator* (Vector4): Vector4 
+| + operator float*()
+| + operator[] (int): Vector4& 
+| + setRotateX(float): void 
+| + setRotateY(float): void 
+| + setRotateZ(float): void 
+
+
+1. _User Interface GIF_
 
 - N/A
 
